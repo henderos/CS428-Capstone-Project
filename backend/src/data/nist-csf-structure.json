@@ -1,0 +1,308 @@
+{
+  "framework": "NIST Cybersecurity Framework 2.0",
+  "version": "2.0",
+  "functions": [
+    {
+      "id": "GV",
+      "name": "Govern",
+      "description": "The organization's cybersecurity risk management strategy, expectations, and policy are established, communicated, and monitored.",
+      "categories": [
+        {
+          "id": "GV.OC",
+          "name": "Organizational Context",
+          "description": "The circumstances that surround the organization's cybersecurity risk management decisions are understood.",
+          "subcategories": [
+            {
+              "id": "GV.OC-01",
+              "description": "The organizational mission is understood and informs cybersecurity risk management.",
+              "order": 1
+            },
+            {
+              "id": "GV.OC-02",
+              "description": "Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered.",
+              "order": 2
+            },
+            {
+              "id": "GV.OC-03",
+              "description": "Legal, regulatory, and contractual requirements regarding cybersecurity are understood and managed.",
+              "order": 3
+            },
+            {
+              "id": "GV.OC-04",
+              "description": "Critical objectives, capabilities, and services that stakeholders depend on or expect from the organization are understood and communicated.",
+              "order": 4
+            },
+            {
+              "id": "GV.OC-05",
+              "description": "Outcomes, capabilities, and services that the organization depends on are understood and communicated.",
+              "order": 5
+            }
+          ]
+        },
+        {
+          "id": "GV.RM",
+          "name": "Risk Management Strategy",
+          "description": "The organization's priorities, constraints, risk tolerance and appetite statements, and assumptions are established, communicated, and used to support operational risk decisions.",
+          "subcategories": [
+            {
+              "id": "GV.RM-01",
+              "description": "Risk management objectives are established and agreed to by organizational stakeholders.",
+              "order": 1
+            },
+            {
+              "id": "GV.RM-02",
+              "description": "Risk appetite and risk tolerance statements are established, communicated, and maintained.",
+              "order": 2
+            },
+            {
+              "id": "GV.RM-03",
+              "description": "Cybersecurity risk management activities and outcomes are included in enterprise risk management processes.",
+              "order": 3
+            },
+            {
+              "id": "GV.RM-04",
+              "description": "Strategic direction that describes appropriate risk response options is established and communicated.",
+              "order": 4
+            },
+            {
+              "id": "GV.RM-05",
+              "description": "Lines of communication across the organization are established for cybersecurity risks, including risks from suppliers and other third parties.",
+              "order": 5
+            },
+            {
+              "id": "GV.RM-06",
+              "description": "A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated.",
+              "order": 6
+            },
+            {
+              "id": "GV.RM-07",
+              "description": "Strategic opportunities are informed by organizational cybersecurity risk management.",
+              "order": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ID",
+      "name": "Identify",
+      "description": "The organization's current cybersecurity risks are understood.",
+      "categories": [
+        {
+          "id": "ID.AM",
+          "name": "Asset Management",
+          "description": "Assets are identified and managed consistent with their relative importance to organizational objectives and the organization's risk strategy.",
+          "subcategories": [
+            {
+              "id": "ID.AM-01",
+              "description": "Inventories of hardware managed by the organization are maintained.",
+              "order": 1
+            },
+            {
+              "id": "ID.AM-02",
+              "description": "Inventories of software, services, and systems managed by the organization are maintained.",
+              "order": 2
+            },
+            {
+              "id": "ID.AM-03",
+              "description": "Representations of the organization's authorized network communication and internal and external network data flows are maintained.",
+              "order": 3
+            },
+            {
+              "id": "ID.AM-04",
+              "description": "Inventories of services provided by suppliers are maintained.",
+              "order": 4
+            },
+            {
+              "id": "ID.AM-05",
+              "description": "Assets are prioritized based on classification, criticality, resources, and impact on the mission.",
+              "order": 5
+            },
+            {
+              "id": "ID.AM-07",
+              "description": "Inventories of data and corresponding metadata for enterprise data are maintained.",
+              "order": 6
+            },
+            {
+              "id": "ID.AM-08",
+              "description": "Systems, hardware, software, services, and data are managed throughout their life cycles.",
+              "order": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PR",
+      "name": "Protect",
+      "description": "Safeguards to manage the organization's cybersecurity risks are used.",
+      "categories": [
+        {
+          "id": "PR.AA",
+          "name": "Identity Management, Authentication and Access Control",
+          "description": "Access to physical and logical assets is limited to authorized users, services, and hardware.",
+          "subcategories": [
+            {
+              "id": "PR.AA-01",
+              "description": "Identities and credentials for authorized users, services, and hardware are managed by the organization.",
+              "order": 1
+            },
+            {
+              "id": "PR.AA-02",
+              "description": "Identities are proofed and bound to credentials based on the context of interactions.",
+              "order": 2
+            },
+            {
+              "id": "PR.AA-03",
+              "description": "Users, services, and hardware are authenticated.",
+              "order": 3
+            },
+            {
+              "id": "PR.AA-04",
+              "description": "Identity assertions are protected, conveyed, and verified.",
+              "order": 4
+            },
+            {
+              "id": "PR.AA-05",
+              "description": "Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties.",
+              "order": 5
+            },
+            {
+              "id": "PR.AA-06",
+              "description": "Physical access to assets is managed, monitored, and enforced commensurate with risk.",
+              "order": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE",
+      "name": "Detect",
+      "description": "Possible cybersecurity attacks and compromises are found and analyzed.",
+      "categories": [
+        {
+          "id": "DE.CM",
+          "name": "Continuous Monitoring",
+          "description": "Assets are monitored to find anomalies, indicators of compromise, and other potentially adverse events.",
+          "subcategories": [
+            {
+              "id": "DE.CM-01",
+              "description": "Networks and network services are monitored to find potentially adverse events.",
+              "order": 1
+            },
+            {
+              "id": "DE.CM-02",
+              "description": "The physical environment is monitored to find potentially adverse events.",
+              "order": 2
+            },
+            {
+              "id": "DE.CM-03",
+              "description": "Personnel activity and technology usage are monitored to find potentially adverse events.",
+              "order": 3
+            },
+            {
+              "id": "DE.CM-06",
+              "description": "External service provider activities and services are monitored to find potentially adverse events.",
+              "order": 4
+            },
+            {
+              "id": "DE.CM-09",
+              "description": "Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events.",
+              "order": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RS",
+      "name": "Respond",
+      "description": "Actions regarding a detected cybersecurity incident are taken.",
+      "categories": [
+        {
+          "id": "RS.MA",
+          "name": "Incident Management",
+          "description": "Responses to detected cybersecurity incidents are managed.",
+          "subcategories": [
+            {
+              "id": "RS.MA-01",
+              "description": "The incident response plan is executed in coordination with relevant third parties once an incident is declared.",
+              "order": 1
+            },
+            {
+              "id": "RS.MA-02",
+              "description": "Incident reports are triaged and validated.",
+              "order": 2
+            },
+            {
+              "id": "RS.MA-03",
+              "description": "Incidents are categorized and prioritized.",
+              "order": 3
+            },
+            {
+              "id": "RS.MA-04",
+              "description": "Incidents are escalated or elevated as needed.",
+              "order": 4
+            },
+            {
+              "id": "RS.MA-05",
+              "description": "The criteria for initiating incident recovery are applied.",
+              "order": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC",
+      "name": "Recover",
+      "description": "Assets and operations affected by a cybersecurity incident are restored.",
+      "categories": [
+        {
+          "id": "RC.RP",
+          "name": "Incident Recovery Plan Execution",
+          "description": "Restoration activities are performed to ensure operational availability of systems and services affected by cybersecurity incidents.",
+          "subcategories": [
+            {
+              "id": "RC.RP-01",
+              "description": "The incident recovery plan is executed in coordination with relevant third parties once initiated from the incident response process.",
+              "order": 1
+            },
+            {
+              "id": "RC.RP-02",
+              "description": "Recovery actions are selected, scoped, prioritized, and performed.",
+              "order": 2
+            },
+            {
+              "id": "RC.RP-03",
+              "description": "The integrity of backups and other restoration assets is verified before using them for restoration.",
+              "order": 3
+            },
+            {
+              "id": "RC.RP-04",
+              "description": "Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms.",
+              "order": 4
+            },
+            {
+              "id": "RC.RP-05",
+              "description": "The integrity of restored assets is verified, systems and services are restored, and normal operating status is confirmed.",
+              "order": 5
+            },
+            {
+              "id": "RC.RP-06",
+              "description": "The end of incident recovery operations is declared based on criteria, and the declaration is communicated to relevant stakeholders.",
+              "order": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "This is a simplified version showing the structure with sample subcategories.",
+    "The full NIST CSF 2.0 contains 106 subcategories across all 6 functions.",
+    "Each subcategory should have current and target maturity levels (0-5 scale).",
+    "This structure should be expanded by the Data/Content team member to include all 106 subcategories."
+  ]
+}
