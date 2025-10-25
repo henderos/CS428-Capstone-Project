@@ -60,24 +60,57 @@ Expected output:
 Open your browser to **http://localhost:3000**
 
 **Expected elements on home page:**
+- Global navigation header with links to all pages
 - Welcome message
 - Maturity scale (0-5) explanation
 - Six colorful function cards (Govern, Identify, Protect, Detect, Respond, Recover)
-- "View Overall Assessment" button
+- "View Overall Assessment" button in the navigation header
 
 ### 4. Test Navigation
 
-Click on each function card to verify the routing works:
-- Click "Govern" → should navigate to /govern
-- Click "Identify" → should navigate to /identify
-- Click "Protect" → should navigate to /protect
-- Click "Detect" → should navigate to /detect
-- Click "Respond" → should navigate to /respond
-- Click "Recover" → should navigate to /recover
+**Global Navigation Header:**
+- The header should be visible on all pages
+- The current page should be highlighted in the navigation
+- Click each navigation link to verify it loads the correct page:
+  - "Home" → should navigate to /
+  - "Govern" → should navigate to /govern
+  - "Identify" → should navigate to /identify
+  - "Protect" → should navigate to /protect
+  - "Detect" → should navigate to /detect
+  - "Respond" → should navigate to /respond
+  - "Recover" → should navigate to /recover
+  - "Overall" → should navigate to /overall
 
-Click "View Overall Assessment" to see the Overall page.
+**Function Cards (Home Page Only):**
+- Click on each function card to verify it navigates to the corresponding function page
+- The header should update to show the active page
 
-Use "Back to Home" button to return to the home page.
+### 5. Test Session Storage
+
+1. **Set a Global Target Level:**
+   - On the home page, use the target level selector
+   - The selected level should persist when navigating between pages
+   - Check browser's session storage for `global_target_level`
+   - The level should be reflected in the header's target level indicator
+
+2. **Set Function-Level Targets:**
+   - Navigate to any function page (e.g., /govern)
+   - Set a target level for the function
+   - The selected level should be saved in session storage (e.g., `govern_target_level`)
+   - The level should persist when returning to the page
+   - The function page should show the function-specific target level
+
+3. **Reset to Global Target:**
+   - On any function page, click "Reset to Global Target"
+   - The function should use the global target level
+   - The function-specific target should be removed from session storage
+   - The page should update to show the global target level
+
+4. **Cross-Page Consistency:**
+   - Set a global target level
+   - Navigate between function pages and verify the global target is used by default
+   - Set function-specific targets and verify they override the global target
+   - The header should always show the current target level for the active page
 
 ## API Endpoint Testing
 
