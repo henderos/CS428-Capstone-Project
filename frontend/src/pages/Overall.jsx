@@ -1,13 +1,10 @@
-import React from 'react'
-import { Link } from 'react-router-dom'
+import React from 'react';
+import Header from '../components/Header';
 
 function Overall() {
   return (
     <div className="overall-page">
-      <header>
-        <h1>Overall Gap Assessment</h1>
-        <Link to="/" className="btn-secondary">Back to Home</Link>
-      </header>
+      <Header />
 
       <main>
         <section className="summary">

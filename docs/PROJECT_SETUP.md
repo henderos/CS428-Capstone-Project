@@ -82,8 +82,13 @@ CS428-Capstone-Project/
 ├── frontend/               # React frontend application
 │   ├── src/
 │   │   ├── components/    # Reusable UI components
+│   │   │   ├── AssessmentTable.jsx  # Table for displaying subcategories
+│   │   │   ├── Header.jsx          # Global navigation header
+│   │   │   └── MaturityLevelSelector.jsx  # Target level selector
 │   │   ├── pages/         # Page components (Home, Functions, Overall)
 │   │   ├── styles/        # CSS files
+│   │   │   ├── App.css    # Global styles
+│   │   │   └── Header.css # Header-specific styles
 │   │   └── utils/         # Utility functions
 │   ├── package.json
 │   └── vite.config.js
@@ -105,40 +110,60 @@ CS428-Capstone-Project/
 
 ### Running the Application
 
-**Option 1: Two Separate Terminals**
+1. **Start the backend server**
+   ```bash
+   cd backend
+   npm run dev
+   ```
+   - The backend runs on port 5001 by default
+   - API endpoints are prefixed with `/api`
+   - Health check endpoint: `GET /api/health`
 
-Terminal 1 (Backend):
-```bash
-cd backend
-npm run dev
-```
+2. **Start the frontend development server**
+   ```bash
+   cd frontend
+   npm run dev
+   ```
+   - The frontend runs on port 3000 by default
+   - Uses Vite for fast development server
+   - Auto-reloads on file changes
 
-Terminal 2 (Frontend):
-```bash
-cd frontend
-npm run dev
-```
+3. **Access the application**
+   - Frontend: http://localhost:3000
+   - Backend API: http://localhost:5001
 
-**Option 2: Using a Process Manager**
-```bash
-# Install concurrently (optional)
-npm install -g concurrently
+## Component Architecture
 
-# Run both from project root (script to be added)
-npm run dev
-```
+### Header Component
+- Located at `frontend/src/components/Header.jsx`
+- Provides global navigation to all pages
+- Shows current page and target level
+- Consistent across all pages
 
-### Building for Production
+### Maturity Level Selector
+- Reusable component for selecting target levels (0-5)
+- Used on both home page and function pages
+- Shows current selection and provides visual feedback
 
-**Frontend:**
-```bash
-cd frontend
-npm run build
-# Output will be in frontend/dist/
-```
+### Assessment Table
+- Displays subcategories for each function
+- Shows current and target levels
+- Provides controls for setting subcategory levels
 
-**Backend:**
-No build step required. Ensure all environment variables in `.env` are configured for production.
+## Key Features
+
+- **Frontend**: React-based single page application with client-side routing
+- **Navigation**: Global header with consistent navigation across all pages
+- **Target Level Management**:
+  - Global target level setting
+  - Function-specific target level overrides
+  - Visual indicators of current target level
+  - Session persistence of all settings
+- **Backend**: Node.js with Express
+- **Data Persistence**: Session storage (browser)
+- **Responsive Design**: Works on desktop and mobile devices
+- **Accessibility**: WCAG 2.1 AA compliant with keyboard navigation
+- **Security**: CSRF protection, input validation, and session management
 
 ## Team Responsibilities
 
